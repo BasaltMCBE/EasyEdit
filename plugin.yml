@@ -1,7 +1,7 @@
 # EasyEdit pour Basalt : édition du monde en volume, sur le modèle du plugin EasyEdit de
 # PocketMine. Les commandes sont celles du jeu (/set stone).
 name: EasyEdit
-version: 1.0.0
+version: 1.0.0-BETA
 main: main.lua
 api: 1
 description: Édition du monde en volume (sélection, remplissage, copier-coller, annulation)
